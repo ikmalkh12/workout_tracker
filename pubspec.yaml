@@ -1,0 +1,33 @@
+name: workout_tracker
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  fl_chart: ^1.1.1
+  flutter:
+    sdk: flutter
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  provider: ^6.1.5+1
+  image_picker: ^1.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.13
+  hive_generator: ^2.0.1
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: "ic_launcher" # Nama file ikon untuk Android
+  ios: true # Aktifkan untuk iOS
+  image_path: "assets/icon/icon.png" # Jalur file gambar yang kamu siapkan di Langkah 1
+  min_sdk_android: 21 # Disarankan untuk Android modern
